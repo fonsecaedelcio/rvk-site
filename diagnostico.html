@@ -248,7 +248,7 @@ var byName = {}; dims.forEach(function(d){ byName[d.name] = d.score; });
 var core = Math.min(byName['Caixa'], byName['Margem'], byName['Dívida'], byName['Operação'], byName['Gestão']);
 var paths = [];
 if (core < 60) paths.push({tag:'CONSULTORIA E CONSELHO', title:'Projeto de diagnóstico e reestruturação', text:'As notas de caixa, margem, dívida, operação ou gestão pedem uma leitura com os números na mesa e um plano de 24 meses.', who:'Lidera: Edélcio Fonseca'});
-if (byName['Digital e IA'] < 60) paths.push({tag:'EFICIÊNCIA COM IA', title:'Automatizar rotinas e reduzir custo', text:'Há horas de trabalho manual que podem ser automatizadas: relatórios, conciliação, cobrança e atendimento.', who:'Lidera: Murilo Marques'});
+if (byName['Digital e IA'] < 60) paths.push({tag:'EFICIÊNCIA COM IA', title:'Automatizar rotinas e reduzir custo', text:'Há horas de trabalho manual que podem ser automatizadas: relatórios, conciliação, cobrança e atendimento.', who:'Supervisão: Edélcio Fonseca e Marcia Rosso'});
 if (byName['Caixa'] < 60 || byName['Gestão'] < 60) paths.push({tag:'BPO E OUTSOURCING', title:'Deixar a rotina financeira com a RVK', text:'A RVK pode absorver a rotina financeira e administrativa, com controles, relatório mensal e supervisão da diretoria.', who:'Lideram: Edélcio Fonseca e Marcia Rosso'});
 if (!paths.length) paths.push({tag:'CONSULTORIA E CONSELHO', title:'Conversa de conselho', text:'A empresa está bem estruturada. O próximo passo costuma ser estratégia de expansão, governança ou uma transação.', who:'Lidera: Edélcio Fonseca'});
 var prios = dims.slice().sort(function(a,b){return a.score - b.score;}).slice(0,3).map(function(d){ return {name:d.name, text:PRIO[d.name]}; });
