@@ -111,6 +111,14 @@ footer a{color:var(--text)}
 </style>
 <style>.wa-fixo{position:fixed;right:16px;bottom:16px;z-index:50;display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:#1F8A5B;box-shadow:0 8px 24px rgba(15,46,36,.28);transition:transform .15s}.wa-fixo:hover{transform:scale(1.06)}@media print{.wa-fixo{display:none}}</style>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GEVKLMDFRQ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-GEVKLMDFRQ');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button');if(!a)return;var h=a.getAttribute('href')||'';var t=(a.innerText||'').trim().slice(0,60);
+if(h.indexOf('wa.me')>-1)gtag('event','clique_whatsapp',{local:a.className==='wa-fixo'?'botao_fixo':'pagina'});
+else if(h.indexOf('/diagnostico')===0)gtag('event','clique_diagnostico',{texto:t});
+else if(location.pathname.indexOf('/diagnostico')===0&&/^Come[cç]ar/i.test(t))gtag('event','diagnostico_inicio');},true);
+(function(){var f=window.fetch;if(!f)return;window.fetch=function(u,o){try{if(String(u).indexOf('script.google.com/macros')>-1){var or='';try{or=JSON.parse(o.body).origem||''}catch(e){}gtag('event','generate_lead',{origem:or})}}catch(e){}return f.apply(this,arguments)}})();
+</script>
 </head>
 <body>
 <header><div class="wrap">

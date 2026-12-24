@@ -72,6 +72,14 @@ section[id]{padding-top:48px !important;padding-bottom:48px !important}#topo{pad
 }
 </style>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GEVKLMDFRQ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-GEVKLMDFRQ');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button');if(!a)return;var h=a.getAttribute('href')||'';var t=(a.innerText||'').trim().slice(0,60);
+if(h.indexOf('wa.me')>-1)gtag('event','clique_whatsapp',{local:a.className==='wa-fixo'?'botao_fixo':'pagina'});
+else if(h.indexOf('/diagnostico')===0)gtag('event','clique_diagnostico',{texto:t});
+else if(location.pathname.indexOf('/diagnostico')===0&&/^Come[cç]ar/i.test(t))gtag('event','diagnostico_inicio');},true);
+(function(){var f=window.fetch;if(!f)return;window.fetch=function(u,o){try{if(String(u).indexOf('script.google.com/macros')>-1){var or='';try{or=JSON.parse(o.body).origem||''}catch(e){}gtag('event','generate_lead',{origem:or})}}catch(e){}return f.apply(this,arguments)}})();
+</script>
 </head>
 <body>
 <div id="app">
