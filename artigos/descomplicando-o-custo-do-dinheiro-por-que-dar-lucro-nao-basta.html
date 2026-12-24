@@ -121,21 +121,9 @@ footer a{color:var(--text)}
 <p>O diagnóstico da RVK leva cerca de 5 minutos e devolve uma nota em seis dimensões, com as prioridades de investigação. Se preferir, a conversa é reservada.</p>
 <div class="row"><a class="btn gold" href="/diagnostico">Fazer o diagnóstico</a><a class="btn" href="https://wa.me/5511976564498?text=Ol%C3%A1%2C%20li%20um%20artigo%20no%20site%20da%20RVK%20Neg%C3%B3cios%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener">Falar no WhatsApp</a></div>
 </div>
-<div class="bol">
-<p class="label">BOLETIM RVK</p>
-<h2>Receba o Boletim RVK no seu e-mail</h2>
-<p>Uma leitura curta, de segunda a sexta, sobre gestão, reestruturação, varejo e IA. Às sextas, edição cultural.</p>
-<form class="bolf" onsubmit="return rvkBoletim(this)">
-<input type="email" name="email" required placeholder="seu@email.com.br" aria-label="E-mail">
-<button type="submit">Quero receber</button>
-</form>
-<small class="bolmsg" role="status"></small>
-<small>Ao assinar, você concorda com a <a href="/privacidade">política de privacidade</a>.</small>
-</div>
 <script>
 var RVK_LEADS='https://script.google.com/macros/s/AKfycbxh43V1rMmgVoDG_1iEIYLKpCE3anHps9x9QYbntiOEhUy16ugD6fmX1QD63Z4B05e2/exec';
 function rvkLead(p){try{p.pagina=location.href.split('?')[0];fetch(RVK_LEADS,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(p),keepalive:true})}catch(e){}}
-function rvkBoletim(f){var e=f.email.value.trim();var m=f.parentNode.querySelector('.bolmsg');if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)){m.textContent='Confira o e-mail.';return false}rvkLead({origem:'Boletim',email:e});f.reset();m.textContent='Pronto. Você vai receber o próximo Boletim RVK no seu e-mail.';return false}
 </script>
 <section class="more"><p class="label">LEIA TAMBÉM</p><div class="list"><a href="/artigos/sua-equipe-ja-usa-ia-e-talvez-voce-nao" data-tag="DIGITAL E IA" data-serie=""><time datetime="2026-10-26">26/10/2026</time><span style="flex:1"><strong>Sua equipe já usa IA, e talvez você não saiba onde</strong></span><i aria-hidden="true">→</i></a><a href="/artigos/ia-nao-substitui-julgamento" data-tag="DIGITAL E IA" data-serie=""><time datetime="2026-09-29">29/09/2026</time><span style="flex:1"><strong>IA não substitui julgamento</strong></span><i aria-hidden="true">→</i></a><a href="/artigos/virada-comeca-pelos-numeros" data-tag="REESTRUTURAÇÃO" data-serie=""><time datetime="2026-11-09">09/11/2026</time><span style="flex:1"><strong>Por que a virada de uma empresa quase nunca começa pelas vendas</strong></span><i aria-hidden="true">→</i></a><a href="/artigos/a-decisao-ficou-para-a-proxima-reuniao" data-tag="LIDERANÇA E PESSOAS" data-serie=""><time datetime="2026-11-09">09/11/2026</time><span style="flex:1"><strong>A decisão ficou para a próxima reunião</strong></span><i aria-hidden="true">→</i></a><a href="/artigos/quem-brilha-na-entrevista-sustenta-a-entrega" data-tag="LIDERANÇA E PESSOAS" data-serie=""><time datetime="2026-11-07">07/11/2026</time><span style="flex:1"><strong>Quem brilha na entrevista sustenta a entrega?</strong></span><i aria-hidden="true">→</i></a></div><p style="margin-top:18px"><a class="rss" href="/artigos">Ver todos os 76 textos →</a></p></section>
 </div></main>
